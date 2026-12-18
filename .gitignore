@@ -1,0 +1,6 @@
+dist
+node_modules
+demo.html
+
+test-results
+playwright-report
